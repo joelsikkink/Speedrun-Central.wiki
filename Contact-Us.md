@@ -1,3 +1,5 @@
-Cade Yamamoto
-Jhun Heinrich Domingo
-Joel Sikkink
+## Cade Yamamoto
+
+## Jhun Heinrich Domingo
+
+## Joel Sikkink
