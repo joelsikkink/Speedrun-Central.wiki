@@ -62,4 +62,5 @@ That is the basis and core functionality of the site.
 We currently would not suggest hosting this site without some changes to the default user accounts. If the site was hosted online in its current form the very vulnerable passwords of the default accounts would be a clear and evident issue. This site is meant for educational purposes and should not be hosted online without our consent. Hosting the site locally to view is fine.
 
 The release of the site is accessible from this link: https://github.com/joelsikkink/Speedrun-Central/releases/tag/1.0
+
 COPYRIGHT NOTICE: https://github.com/joelsikkink/Speedrun-Central/blob/main/LICENSE
